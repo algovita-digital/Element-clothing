@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;1,900&display=swap');
+@tailwind base; @tailwind components; @tailwind utilities;
+body{@apply bg-paper text-ink font-sans;}
+h1,h2{@apply italic font-black uppercase tracking-tight;}
+:focus-visible{outline:3px solid #6f9ae0;outline-offset:2px}
+.btn{@apply bg-cobalt text-white px-5 py-3 font-semibold disabled:opacity-40;}
+.field{@apply border border-cobalt/30 bg-white px-3 py-2 w-full;}
+.drift{animation:drift 7s ease-out both}
+@keyframes drift{from{transform:scale(1.07)}to{transform:scale(1)}}
+.hero-slide-title{
+  color:#fffaf0;
+  -webkit-text-stroke:1px rgba(2,61,141,.55);
+  paint-order:stroke fill;
+  text-shadow:0 3px 12px rgba(0,0,0,.8);
+}
+.hero-slide-subtitle{
+  color:#dce9f7;
+  font-weight:600;
+  letter-spacing:.01em;
+  text-shadow:0 2px 8px rgba(0,0,0,.95);
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
